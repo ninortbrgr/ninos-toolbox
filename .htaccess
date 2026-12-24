@@ -1,0 +1,3 @@
+# Falls der Webserver auf das Projektverzeichnis statt auf public/ zeigt:
+# alles sperren, nur public/ gibt sich selbst wieder frei.
+Require all denied

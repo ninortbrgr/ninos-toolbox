@@ -221,3 +221,6 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Toolbox: Datenbank, Sessions und hochgeladene Bilder
+/data/
